@@ -1,0 +1,419 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 4.2.1
+
+Name: AndroidManifest.xml
+SHA1-Digest: 3nVIlHyCQAtjUNRLwRQIKPsJRYg=
+
+Name: META-INF/androidx.activity_activity.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.arch.core_core-runtime.version
+SHA1-Digest: OGGiGAP82euSpAMCew2iu3rdTeE=
+
+Name: META-INF/androidx.core_core.version
+SHA1-Digest: BeF7ZGqBckDCBhhvlPj0xwl01dw=
+
+Name: META-INF/androidx.customview_customview.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.fragment_fragment.version
+SHA1-Digest: BeF7ZGqBckDCBhhvlPj0xwl01dw=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+SHA1-Digest: OGGiGAP82euSpAMCew2iu3rdTeE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata.version
+SHA1-Digest: OGGiGAP82euSpAMCew2iu3rdTeE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime.version
+SHA1-Digest: NT7mjKJGjc5kZNMxBEZD01D9JW8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+SHA1-Digest: +XsPgR8lkGq3jxqliRDbV1fGTFg=
+
+Name: META-INF/androidx.loader_loader.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.savedstate_savedstate.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.versionedparcelable_versionedparcelable.versio
+ n
+SHA1-Digest: BeF7ZGqBckDCBhhvlPj0xwl01dw=
+
+Name: META-INF/androidx.viewpager_viewpager.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.webkit_webkit.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/app_release.kotlin_module
+SHA1-Digest: nY3nq3KHYZsyTsFxG7c6Uid/K90=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA1-Digest: Srb6/hCzitHMI/s9JDXhcBhY0IE=
+
+Name: META-INF/flutter_app_upgrade_release.kotlin_module
+SHA1-Digest: nY3nq3KHYZsyTsFxG7c6Uid/K90=
+
+Name: META-INF/kotlin-stdlib-common.kotlin_module
+SHA1-Digest: 03ZkBeO8M39QAyUmsNX69SzhKnI=
+
+Name: META-INF/kotlin-stdlib-jdk7.kotlin_module
+SHA1-Digest: 0AM2cAGj5+odMTZxExK5Hw2K/ic=
+
+Name: META-INF/kotlin-stdlib.kotlin_module
+SHA1-Digest: fuLbjBG4PLnH0tLdSHkgg2raU8E=
+
+Name: META-INF/wakelock_release.kotlin_module
+SHA1-Digest: nY3nq3KHYZsyTsFxG7c6Uid/K90=
+
+Name: assets/flutter_assets/AssetManifest.json
+SHA1-Digest: P5BNcMvTpie1Qx7iL4hjBDsTJts=
+
+Name: assets/flutter_assets/FontManifest.json
+SHA1-Digest: f1D/YFGe+tOaSlRslzU0WcFtvN0=
+
+Name: assets/flutter_assets/NOTICES
+SHA1-Digest: anRG3UZsipS2pJAzNjMVZQuqLeI=
+
+Name: assets/flutter_assets/fonts/MaterialIcons-Regular.otf
+SHA1-Digest: EAuykK1hH5wKTIMH9QiQLV0vxQY=
+
+Name: assets/flutter_assets/packages/cupertino_icons/assets/CupertinoI
+ cons.ttf
+SHA1-Digest: Kc6hfoI7bL1L818m3I3/SFUwfxo=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_AMS-Regular.ttf
+SHA1-Digest: jLEYenrrwywd6geSl2moSelD/08=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Caligraphic-Bold.ttf
+SHA1-Digest: PqqDAykNlGTU/nOXBgeIuGs5ego=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Caligraphic-Regular.ttf
+SHA1-Digest: IouOybFaKIVLW3bZb4jL8q2wzng=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Fraktur-Bold.ttf
+SHA1-Digest: ++7e6p6itiOrZisMT9gFdqCh3rg=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Fraktur-Regular.ttf
+SHA1-Digest: 9E7ZGhxbIkKdaGS3Cgca7UKTouY=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Main-Bold.ttf
+SHA1-Digest: lmVQInlzfThmItFUeXtv3Lol9BM=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Main-BoldItalic.ttf
+SHA1-Digest: feolgbw+wXNqdx2vFu9Emh0W7fg=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Main-Italic.ttf
+SHA1-Digest: RkZrGwfb//UhZjbNrbTvf9ZNrsc=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Main-Regular.ttf
+SHA1-Digest: D+1uLbcWs4g0jBzL9gxekoXrfZw=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Math-BoldItalic.ttf
+SHA1-Digest: ir7aGCiPc1mC8eU63hKIdo0uZZs=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Math-Italic.ttf
+SHA1-Digest: PM+pj61qWohcZ6+BFmTGWY5Ev2o=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_SansSerif-Bold.ttf
+SHA1-Digest: 70ihQLtcOmFm2lMLLKRw2ay1kOM=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_SansSerif-Italic.ttf
+SHA1-Digest: 1SaCTrRWLkq0fARSaHp1Z42lFuo=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_SansSerif-Regular.ttf
+SHA1-Digest: 1ovkUgW6Fznp9olk/Wo6pFRwQkY=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Script-Regular.ttf
+SHA1-Digest: hYINNHvTTWOnApsTL7ny7uX/2nI=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Size1-Regular.ttf
+SHA1-Digest: DzqKyIJ0ld1K0bZVslsJubPzr5g=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Size2-Regular.ttf
+SHA1-Digest: ViU/GeXQGT/5DqhLIBbhhs7HQSg=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Size3-Regular.ttf
+SHA1-Digest: ZICMN4NDLicD137YvFXcJ3jQ+mQ=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Size4-Regular.ttf
+SHA1-Digest: FFCzbiqpMa1vgFnFJSpvXexZX/c=
+
+Name: assets/flutter_assets/packages/flutter_math_fork/lib/katex_fonts
+ /fonts/KaTeX_Typewriter-Regular.ttf
+SHA1-Digest: HQs50swkhGUKEizNysX/ez0DRnc=
+
+Name: assets/flutter_assets/packages/wakelock_web/assets/no_sleep.js
+SHA1-Digest: 4X7PZ95hkgUE15GU2+5c1VKgHP0=
+
+Name: classes.dex
+SHA1-Digest: tLbdugknpCdDRvK533kHuNQgSmM=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA1-Digest: BNKjaAG8N9m1TLFvNXuaHR9y8Eo=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA1-Digest: OhB+GKvj+kfdxJRhT0ndJbHJ4L8=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA1-Digest: +vIhfyors/P2TaFVQ0vfQnZK1ik=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA1-Digest: nAaCYLgP/HasFILGljnGXTzS36w=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA1-Digest: IJiWNv1DZ7v1D6XUNHbzqMEYRCs=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA1-Digest: cZsLFkzGQfMKVV+cwGttW95Sji4=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA1-Digest: AmDmKB115rqWej499qVJhFgsvkE=
+
+Name: lib/arm64-v8a/libapp.so
+SHA1-Digest: Fu6zvzMvqeSir5r+cKWKb6qevsc=
+
+Name: lib/arm64-v8a/libflutter.so
+SHA1-Digest: KjFARU3f/j5ptnAUHMDKnzh26XY=
+
+Name: lib/armeabi-v7a/libapp.so
+SHA1-Digest: O2cHfWf1DGWXTIFEGM5yT8LYsi4=
+
+Name: lib/armeabi-v7a/libflutter.so
+SHA1-Digest: YQRV5n+r0jnYUK4MZduXX3DY9hs=
+
+Name: lib/x86_64/libapp.so
+SHA1-Digest: hMuIX6wrqpwip4/CDwVD1YjIaqg=
+
+Name: lib/x86_64/libflutter.so
+SHA1-Digest: CWB7AQZRA3T7Jx6Vg3nx89jdjpk=
+
+Name: res/09.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/0y.png
+SHA1-Digest: kFlsAfcqGknS1IIpU9UmHF661bY=
+
+Name: res/1S.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/1k.png
+SHA1-Digest: Sexq2Rt95DuqHOFoqt2yYsYFZ6s=
+
+Name: res/1r.png
+SHA1-Digest: GLZWyXUUSXBNCChvzBh+tij/++0=
+
+Name: res/2P.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/3m.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/4F.png
+SHA1-Digest: jXGlkIVlPL0wpR9D8l6CQX1rUtk=
+
+Name: res/4W.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/4u.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/5Q.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/7B.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/7c.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/8V.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/8r.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/93.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/BB.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/C7.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/C9.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/CG.png
+SHA1-Digest: apY5nocJW379Fs8KKbPw4VH45GA=
+
+Name: res/Cv.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/D2.png
+SHA1-Digest: qgXHpSi/WaLScyhNBsGezeYXaX8=
+
+Name: res/DS.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/EA.png
+SHA1-Digest: GPXZy8tE9mPBI0M1vo55Fl3qL9w=
+
+Name: res/Et.png
+SHA1-Digest: h7TrxZ75Aexqq5Qsv6tbTsCRPsA=
+
+Name: res/FZ.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/Fo.png
+SHA1-Digest: gTce+84NKLTk7Z1oSzPAhLOwfIs=
+
+Name: res/JU.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/K2.xml
+SHA1-Digest: bTJfpDpZhXYlh9JqHCTs7/quSk4=
+
+Name: res/LD.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/Mb.png
+SHA1-Digest: zR8tiCc9YzpimRCVm2tRfHipirw=
+
+Name: res/NR.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/O3.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/O8.png
+SHA1-Digest: CEXkv7QaXtNp3dtSOO7EddsCi2w=
+
+Name: res/Ot.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/Pp.xml
+SHA1-Digest: 1Mm2Hvng7l6LLmck23mScXami8g=
+
+Name: res/Pq.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/Q2.png
+SHA1-Digest: CEXkv7QaXtNp3dtSOO7EddsCi2w=
+
+Name: res/Qv.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/RX.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/SD.png
+SHA1-Digest: 50x6QBmHKMx4Ct9Sh9VnnyiLQ7o=
+
+Name: res/SH.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/SS.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/T2.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/UT.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/Vw.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/WR.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/Xs.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/_e.png
+SHA1-Digest: 1oKiGVJ0wgZ7YhX470jnYyT6Ugk=
+
+Name: res/aA.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/bM.xml
+SHA1-Digest: 1Mm2Hvng7l6LLmck23mScXami8g=
+
+Name: res/dH.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/eK.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/fM.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/fR.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/hj.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/iL.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/jK.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/jy.png
+SHA1-Digest: JMzzaa2nofENctldlBJ83PfqUAk=
+
+Name: res/kb.png
+SHA1-Digest: +UMUumbSdkkqJm+SWhGlHs3KTt8=
+
+Name: res/n1.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/oy.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/q6.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/tf.png
+SHA1-Digest: Wp0Fh3i+tOltH5aKKamOzD2d/wY=
+
+Name: res/tr.9.png
+SHA1-Digest: rJU/U7/gLj7gG47D4S8Rqf0VFKM=
+
+Name: res/u3.png
+SHA1-Digest: nXvwEYEJbnURMEDAUfgaq+59YDs=
+
+Name: res/u6.xml
+SHA1-Digest: PVT9QEHHQ0+HvcJk9bpXXssMvdg=
+
+Name: res/uF.xml
+SHA1-Digest: L0zbuasCMekoER/Um0OoMXcZrN4=
+
+Name: resources.arsc
+SHA1-Digest: AfV99nbmuETtg+5ybJRrUXxIwLA=
+

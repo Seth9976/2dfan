@@ -1,0 +1,34 @@
+.class public final synthetic Lio/flutter/plugins/c/i;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ld/a/c/a/a$d;
+
+
+# instance fields
+.field public final synthetic a:Lio/flutter/plugins/c/o$g;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lio/flutter/plugins/c/o$g;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lio/flutter/plugins/c/i;->a:Lio/flutter/plugins/c/o$g;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;Ld/a/c/a/a$e;)V
+    .locals 1
+
+    iget-object v0, p0, Lio/flutter/plugins/c/i;->a:Lio/flutter/plugins/c/o$g;
+
+    invoke-static {v0, p1, p2}, Lio/flutter/plugins/c/p;->i(Lio/flutter/plugins/c/o$g;Ljava/lang/Object;Ld/a/c/a/a$e;)V
+
+    return-void
+.end method
